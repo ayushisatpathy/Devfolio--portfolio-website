@@ -131,7 +131,8 @@ import { About } from "./sections/About";
 import { Projects } from "./sections/Projects";
 import { Contact } from "./sections/Contact";
 
-import { footer } from "./layout/footer";
+
+import { Footer } from "./layout/footer";
 
 function App() {
 

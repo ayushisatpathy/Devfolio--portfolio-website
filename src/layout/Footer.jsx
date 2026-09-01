@@ -91,7 +91,7 @@ const footerLinks = [
   { href: "#contact", label: "Contact" },
 ];
 
-export const footer = () => {
+export const Footer = () => {
 
   const currentYear = new Date().getFullYear();
 
