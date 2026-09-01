@@ -101,15 +101,98 @@
 //   );
 // };
 
+// export const About = () => {
+//   return (
+
+//     <section  id = "about"className="py-32 px-6 lg:px-16 bg-zinc-950">
+
+//       <div className="max-w-7xl mx-auto grid lg:grid-cols-2 gap-20 items-center">
+
+//         {/* LEFT */}
+
+//         <div>
+
+//           <p className="text-teal-400 uppercase tracking-[6px] mb-4">
+//             About Me
+//           </p>
+
+//           <h2 className="text-4xl md:text-5xl font-bold mb-8">
+//             Building modern digital experiences.
+//           </h2>
+
+//           <p className="text-zinc-400 text-lg leading-relaxed mb-6">
+
+//             I'm a frontend developer passionate about creating
+//             immersive, performant, and visually engaging websites
+//             using React, Tailwind CSS, and modern technologies.
+
+//           </p>
+
+//           <p className="text-zinc-400 text-lg leading-relaxed">
+
+//             I enjoy turning complex problems into elegant user
+//             experiences with smooth animations and premium UI design.
+
+//           </p>
+
+//         </div>
+
+//         {/* RIGHT */}
+
+//         <div className="grid grid-cols-2 gap-6">
+
+//           <div className="bg-white/5 border border-white/10 rounded-3xl p-8 backdrop-blur-md">
+//             <h3 className="text-5xl font-bold text-teal-400 mb-2">
+//               2+
+//             </h3>
+//             <p className="text-zinc-400">
+//               Years Experience
+//             </p>
+//           </div>
+
+//           <div className="bg-white/5 border border-white/10 rounded-3xl p-8 backdrop-blur-md">
+//             <h3 className="text-5xl font-bold text-teal-400 mb-2">
+//               20+
+//             </h3>
+//             <p className="text-zinc-400">
+//               Projects Built
+//             </p>
+//           </div>
+
+//           <div className="bg-white/5 border border-white/10 rounded-3xl p-8 backdrop-blur-md">
+//             <h3 className="text-5xl font-bold text-teal-400 mb-2">
+//               10+
+//             </h3>
+//             <p className="text-zinc-400">
+//               Technologies
+//             </p>
+//           </div>
+
+//           <div className="bg-white/5 border border-white/10 rounded-3xl p-8 backdrop-blur-md">
+//             <h3 className="text-5xl font-bold text-teal-400 mb-2">
+//               100%
+//             </h3>
+//             <p className="text-zinc-400">
+//               Passion Driven
+//             </p>
+//           </div>
+
+//         </div>
+
+//       </div>
+
+//     </section>
+
+//   );
+// };
+
 export const About = () => {
   return (
-
-    <section  id = "about"className="py-32 px-6 lg:px-16 bg-zinc-950">
+    <section id="about" className="py-32 px-6 lg:px-16 bg-zinc-950">
 
       <div className="max-w-7xl mx-auto grid lg:grid-cols-2 gap-20 items-center">
 
         {/* LEFT */}
-
         <div>
 
           <p className="text-teal-400 uppercase tracking-[6px] mb-4">
@@ -117,63 +200,61 @@ export const About = () => {
           </p>
 
           <h2 className="text-4xl md:text-5xl font-bold mb-8">
-            Building modern digital experiences.
+            Building products from idea to deployment.
           </h2>
 
           <p className="text-zinc-400 text-lg leading-relaxed mb-6">
-
-            I'm a frontend developer passionate about creating
-            immersive, performant, and visually engaging websites
-            using React, Tailwind CSS, and modern technologies.
-
+            I'm a full-stack developer who enjoys turning ideas and
+            complex problems into reliable, scalable web applications.
+            I work across the entire stack — from responsive interfaces
+            and REST APIs to databases, authentication, real-time
+            communication, and cloud deployment.
           </p>
 
           <p className="text-zinc-400 text-lg leading-relaxed">
-
-            I enjoy turning complex problems into elegant user
-            experiences with smooth animations and premium UI design.
-
+            I enjoy exploring new technologies, solving challenging
+            problems, and building products that are not only visually
+            polished but also secure, performant, and production-ready.
           </p>
 
         </div>
 
         {/* RIGHT */}
-
         <div className="grid grid-cols-2 gap-6">
 
           <div className="bg-white/5 border border-white/10 rounded-3xl p-8 backdrop-blur-md">
             <h3 className="text-5xl font-bold text-teal-400 mb-2">
-              2+
+              3+
             </h3>
             <p className="text-zinc-400">
-              Years Experience
+              Full-Stack Projects
             </p>
           </div>
 
           <div className="bg-white/5 border border-white/10 rounded-3xl p-8 backdrop-blur-md">
             <h3 className="text-5xl font-bold text-teal-400 mb-2">
-              20+
+              110+
             </h3>
             <p className="text-zinc-400">
-              Projects Built
+              DSA Problems Solved
             </p>
           </div>
 
           <div className="bg-white/5 border border-white/10 rounded-3xl p-8 backdrop-blur-md">
             <h3 className="text-5xl font-bold text-teal-400 mb-2">
-              10+
+              9.3
             </h3>
             <p className="text-zinc-400">
-              Technologies
+              CGPA / 10
             </p>
           </div>
 
           <div className="bg-white/5 border border-white/10 rounded-3xl p-8 backdrop-blur-md">
             <h3 className="text-5xl font-bold text-teal-400 mb-2">
-              100%
+              2nd
             </h3>
             <p className="text-zinc-400">
-              Passion Driven
+              Projectathon 2.0
             </p>
           </div>
 
@@ -182,6 +263,5 @@ export const About = () => {
       </div>
 
     </section>
-
   );
 };

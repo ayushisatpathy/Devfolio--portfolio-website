@@ -91,7 +91,7 @@ const footerLinks = [
   { href: "#contact", label: "Contact" },
 ];
 
-export const Footer = () => {
+export const footer = () => {
 
   const currentYear = new Date().getFullYear();
 
@@ -135,7 +135,7 @@ export const Footer = () => {
 
             <p className="text-zinc-500 mt-4 max-w-md leading-relaxed">
 
-              Frontend developer focused on building immersive,
+              Full Stack developer focused on building immersive,
               modern, and high-performance web experiences.
 
             </p>

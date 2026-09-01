@@ -790,7 +790,7 @@ const handleSubmit = async (e) => {
 
                 I'm currently open to internships,
                 freelance work, collaborations,
-                and exciting frontend opportunities.
+                and exciting full stack development opportunities.
 
               </p>
 

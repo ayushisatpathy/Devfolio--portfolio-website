@@ -7,17 +7,56 @@ import "remixicon/fonts/remixicon.css";
 
 /* SKILLS ARRAY */
 
+// const skills = [
+//   "React",
+//   "JavaScript",
+//   "Tailwind",
+//   "Node.js",
+//   "MongoDB",
+//   "Express",
+//   "Firebase",
+//   "GitHub",
+//   "Figma",
+//   "TypeScript",
+// ];
 const skills = [
-  "React",
+  // Frontend
+  "React.js",
+  "Next.js",
   "JavaScript",
-  "Tailwind",
-  "Node.js",
-  "MongoDB",
-  "Express",
-  "Firebase",
-  "GitHub",
-  "Figma",
   "TypeScript",
+  "Tailwind CSS",
+
+  // Backend
+  "Node.js",
+  "Express.js",
+  "REST APIs",
+  "Socket.IO",
+
+  // Databases
+  "PostgreSQL",
+  "MongoDB",
+  "Supabase",
+  "Prisma",
+  "MySQL",
+
+  // Cloud & DevOps
+  "Docker",
+  "AWS",
+  "AWS ECS",
+  "AWS ECR",
+  "GitHub Actions",
+  "Vercel",
+
+  // Data & AI
+  "Python",
+  "SQL",
+  "Gemini AI",
+
+  // Tools
+  "Git",
+  "GitHub",
+  "Postman",
 ];
 
 export const Hero = () => {
@@ -95,7 +134,7 @@ export const Hero = () => {
           <div className="flex flex-col gap-8 max-w-xl">
 
             <p className="text-teal-400 uppercase tracking-[6px] text-sm">
-              Frontend Developer
+              Full Stack Developer
             </p>
 
             {/* HEADING */}
@@ -128,8 +167,9 @@ export const Hero = () => {
 
             <p className="text-gray-400 text-lg leading-relaxed">
 
-              Hi, I'm Ayushi Satpathy — a frontend developer specializing
-              in React, modern UI design, and scalable web applications.
+              Hi, I'm Ayushi Satpathy — a Full Stack Developer who builds
+              scalable web applications, robust APIs, and AI-powered products
+              from the frontend to cloud deployment.  
 
             </p>
 
@@ -312,7 +352,7 @@ export const Hero = () => {
                     </h3>
 
                     <p className="text-sm text-gray-300">
-                      Frontend Developer
+                      Full Stack Developer
                     </p>
 
                   </div>
